@@ -1,0 +1,365 @@
+import * as echarts from 'echarts';
+
+var chartDom = document.getElementById('main');
+var myChart = echarts.init(chartDom);
+var option;
+
+option = {
+  //: '#f7f7f7',//背景颜色
+  title: [
+    {
+      text: '近五年主营构成',
+      subtext: '(按产品分类)',
+      x: 'center',
+      y: '5%'
+    },
+    {
+      subtext: '2018-12-31',
+      left: '20%',
+      top: '43%',
+      textAlign: 'center'
+    },
+    {
+      subtext: '2019-12-31',
+      left: '48%',
+      top: '43%',
+      textAlign: 'center'
+    },
+    {
+      subtext: '2020-12-31',
+      left: '76%',
+      top: '43%',
+      textAlign: 'center'
+    },
+    {
+      subtext: '2021-12-31',
+      left: '30%',
+      top: '78%',
+      textAlign: 'center'
+    },
+    {
+      subtext: '2022-12-31',
+      left: '65%',
+      top: '78%',
+      textAlign: 'center'
+    }
+  ],
+  tooltip: {
+    show: true,
+    formatter: '{a} <br/>{b} : {c} (亿)'
+  },
+
+  legend: [
+    {
+      x: 'right',
+      y: '5%',
+      data: ['其他(补充)', '其他收入']
+    },
+    {
+      x: 'right',
+      y: '10%',
+      data: ['医疗器械制造', '劳务及服务']
+    }
+  ],
+  toolbox: {
+    show: true,
+    feature: {
+      mark: { show: true },
+      dataView: { show: true, readOnly: false },
+      restore: { show: true },
+      saveAsImage: { show: true }
+    }
+  },
+  calculable: false,
+  series: [
+    {
+      name: '2018-12-31',
+      type: 'pie',
+      center: ['20%', '30%'],
+      radius: [65, 85],
+      data: [
+        { value: 0.5323, name: '其他(补充)' },
+        { value: 0.3312, name: '其他收入' },
+        { value: 8.682, name: '医疗器械制造' },
+        { value: 0, name: '劳务及服务' }
+      ],
+      emphasis: {
+        itemStyle: {
+          // 阴影模糊系数
+          shadowBlur: 10,
+          // 属性设置或返回形状与阴影的水平距离,或称X轴偏移量
+          shadowOffsetX: 0,
+          shadowColor: 'rgba(0, 0, 0, 0.5)'
+        }
+      },
+      label: {
+        //默认参数
+        normal: {
+          show: true,
+          position: 'inner'
+        }
+      },
+      itemStyle: {
+        //系列级个性化
+        normal: {
+          color: function (params) {
+            var colorList = [
+              '#339CD1',
+              '#FE8463',
+              '#9BCA63',
+              '#FAD860',
+              '#9CD2ED',
+              '#F8AB96',
+              '#80BF35',
+              '#F3C72C',
+              '#C1232B'
+            ];
+            return colorList[params.dataIndex];
+          },
+          labelLine: {
+            //饼图不显示线条
+            length: 2,
+            show: false
+          },
+          label: {
+            //饼图不显示文字
+            show: true,
+            position: 'inner', //饼图图上显示百分比
+            formatter: function (params) {
+              return (params.percent - 0).toFixed(0) + '%';
+            },
+            textStyle: {
+              fontSize: 10
+            }
+          }
+        }
+      }
+    },
+    {
+      name: '2019-12-31',
+      type: 'pie',
+      center: ['48%', '30%'],
+      radius: [65, 85],
+      data: [
+        { value: 0.5154, name: '其他(补充)' },
+        { value: 0.163, name: '其他收入' },
+        { value: 9.145, name: '医疗器械制造' },
+        { value: 0, name: '劳务及服务' }
+      ],
+      emphasis: {
+        itemStyle: {
+          // 阴影模糊系数
+          shadowBlur: 10,
+          // 属性设置或返回形状与阴影的水平距离,或称X轴偏移量
+          shadowOffsetX: 0,
+          shadowColor: 'rgba(0, 0, 0, 0.5)'
+        }
+      },
+      itemStyle: {
+        //系列级个性化
+        normal: {
+          color: function (params) {
+            var colorList = [
+              '#339CD1',
+              '#FE8463',
+              '#9BCA63',
+              '#FAD860',
+              '#9CD2ED',
+              '#F8AB96',
+              '#80BF35',
+              '#F3C72C',
+              '#C1232B'
+            ];
+            return colorList[params.dataIndex];
+          },
+          labelLine: {
+            //饼图不显示线条
+            length: 2,
+            show: false
+          },
+          label: {
+            //饼图不显示文字
+            show: true,
+            position: 'inner', //饼图图上显示百分比
+            formatter: function (params) {
+              return (params.percent - 0).toFixed(0) + '%';
+            },
+            textStyle: {
+              fontSize: 10
+            }
+          }
+        }
+      }
+    },
+    {
+      name: '2020-12-31',
+      type: 'pie',
+      center: ['76%', '30%'],
+      radius: [65, 85],
+      data: [
+        { value: 0.5263, name: '其他(补充)' },
+        { value: 0, name: '其他收入' },
+        { value: 10.29, name: '医疗器械制造' },
+        { value: 0.5027, name: '劳务及服务' }
+      ],
+      emphasis: {
+        itemStyle: {
+          // 阴影模糊系数
+          shadowBlur: 10,
+          // 属性设置或返回形状与阴影的水平距离,或称X轴偏移量
+          shadowOffsetX: 0,
+          shadowColor: 'rgba(0, 0, 0, 0.5)'
+        }
+      },
+      itemStyle: {
+        //系列级个性化
+        normal: {
+          color: function (params) {
+            var colorList = [
+              '#339CD1',
+              '#FE8463',
+              '#9BCA63',
+              '#FAD860',
+              '#9CD2ED',
+              '#F8AB96',
+              '#80BF35',
+              '#F3C72C',
+              '#C1232B'
+            ];
+            return colorList[params.dataIndex];
+          },
+          labelLine: {
+            //饼图不显示线条
+            length: 2,
+            show: false
+          },
+          label: {
+            //饼图不显示文字
+            show: true,
+            position: 'inner', //饼图图上显示百分比
+            formatter: function (params) {
+              return (params.percent - 0).toFixed(0) + '%';
+            },
+            textStyle: {
+              fontSize: 10
+            }
+          }
+        }
+      }
+    },
+    {
+      name: '2021-12-31',
+      type: 'pie',
+      center: ['30%', '65%'],
+      radius: [65, 85],
+      data: [
+        { value: 0.5415, name: '其他(补充)' },
+        { value: 0, name: '其他收入' },
+        { value: 10.38, name: '医疗器械制造' },
+        { value: 0.6383, name: '劳务及服务' }
+      ],
+      emphasis: {
+        itemStyle: {
+          // 阴影模糊系数
+          shadowBlur: 10,
+          // 属性设置或返回形状与阴影的水平距离,或称X轴偏移量
+          shadowOffsetX: 0,
+          shadowColor: 'rgba(0, 0, 0, 0.5)'
+        }
+      },
+      itemStyle: {
+        //系列级个性化
+        normal: {
+          color: function (params) {
+            var colorList = [
+              '#339CD1',
+              '#FE8463',
+              '#9BCA63',
+              '#FAD860',
+              '#9CD2ED',
+              '#F8AB96',
+              '#80BF35',
+              '#F3C72C',
+              '#C1232B'
+            ];
+            return colorList[params.dataIndex];
+          },
+          labelLine: {
+            //饼图不显示线条
+            length: 2,
+            show: false
+          },
+          label: {
+            //饼图不显示文字
+            show: true,
+            position: 'inner', //饼图图上显示百分比
+            formatter: function (params) {
+              return (params.percent - 0).toFixed(0) + '%';
+            },
+            textStyle: {
+              fontSize: 10
+            }
+          }
+        }
+      }
+    },
+    {
+      name: '2022-12-31',
+      type: 'pie',
+      center: ['65%', '65%'],
+      radius: [65, 85],
+      data: [
+        { value: 0.5423, name: '其他(补充)' },
+        { value: 0, name: '其他收入' },
+        { value: 9.865, name: '医疗器械制造' },
+        { value: 0.8046, name: '劳务及服务' }
+      ],
+      emphasis: {
+        itemStyle: {
+          // 阴影模糊系数
+          shadowBlur: 10,
+          // 属性设置或返回形状与阴影的水平距离,或称X轴偏移量
+          shadowOffsetX: 0,
+          shadowColor: 'rgba(0, 0, 0, 0.5)'
+        }
+      },
+      itemStyle: {
+        //系列级个性化
+        normal: {
+          color: function (params) {
+            var colorList = [
+              '#339CD1',
+              '#FE8463',
+              '#9BCA63',
+              '#FAD860',
+              '#9CD2ED',
+              '#F8AB96',
+              '#80BF35',
+              '#F3C72C',
+              '#C1232B'
+            ];
+            return colorList[params.dataIndex];
+          },
+          labelLine: {
+            //饼图不显示线条
+            length: 2,
+            show: false
+          },
+          label: {
+            //饼图不显示文字
+            show: true,
+            position: 'inner', //饼图图上显示百分比
+            formatter: function (params) {
+              return (params.percent - 0).toFixed(0) + '%';
+            },
+            textStyle: {
+              fontSize: 10
+            }
+          }
+        }
+      }
+    }
+  ]
+};
+
+option && myChart.setOption(option);

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/index.css" />
+</head>
+<body>
+        <header>
+            <h1>
+                <a href="https://quote.eastmoney.com/sh600055.html" style="text-decoration:none " title="查看更多">
+                万东医疗股票数据可视化中心</a>
+            </h1>
+            <div class="showTime">当前时间：2020年3月17日-0时54分14秒</div>
+            <script>
+                var t = null;
+                t = setTimeout(time, 1000); //開始运行
+                function time() {
+                    clearTimeout(t); //清除定时器
+                    dt = new Date();
+                    var y = dt.getFullYear();
+                    var mt = dt.getMonth() + 1;
+                    var day = dt.getDate();
+                    var h = dt.getHours(); //获取时
+                    var m = dt.getMinutes(); //获取分
+                    var s = dt.getSeconds(); //获取秒
+                    document.querySelector(".showTime").innerHTML =
+                        "当前时间：" +
+                        y +
+                        "年" +
+                        mt +
+                        "月" +
+                        day +
+                        "日"+
+                        "-" +
+                        h +
+                        "时" +
+                        m +
+                        "分" +
+                        s +
+                        "秒";
+                    t = setTimeout(time, 1000); //设定定时器，循环运行
+                }
+            </script>
+        </header>
+    <section class="mainbox">
+        <div class="column">
+            <div class="panel line">
+                <h2>
+                    <a href="https://data.eastmoney.com/zjlx/600055.html" style="text-decoration:none " title="查看更多">
+                    资金流向趋势</a>
+                </h2>
+                <div class="chart"></div>
+                <div class="panel-footer"></div>
+            </div>
+            <div class="panel bar1">
+                <h2>
+                    <a href="https://emweb.securities.eastmoney.com/PC_HSF10/BusinessAnalysis/Index?type=web&code=SH600055#" style="text-decoration:none " title="查看更多">
+                    主营业构成</a>
+                </h2>
+                <div class="chart"></div>
+                <div class="panel-footer"></div>
+            </div>
+            <div class="panel bar2">
+                <h2>
+                    <a href="https://emweb.securities.eastmoney.com/PC_HSF10/IndustryAnalysis/Index?type=web&code=SH600055#" style="text-decoration:none " title="查看更多">
+                    同行比较</a>
+                </h2>
+                <div class="chart"></div>
+                <div class="panel-footer"></div>
+            </div>
+        </div>
+        <div class="column">
+            <div class="no">
+                <div class="no-hd">
+                    <ul>
+                        <li>
+                            <a href="https://www.wandong.com.cn/">
+                            <img src="../images/logo.svg" class="img1"></a>
+                            </li>
+                        <li>21.61</li>
+                    </ul>
+                </div>
+                <div class="no-bd">
+                    <ul>
+                        <li></li>
+                        <li>当前股价</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="map">
+                <div class="chart"></div>
+                <div class="map1"></div>
+                <div class="map2"></div>
+                <div class="map3"></div>
+            </div>
+        </div>
+        <div class="column">
+            <div class="panel pie1">
+                <h2>
+                    <a href="https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SH600055#" style="text-decoration:none " title="查看更多">
+                    股东分析</a>
+                </h2>
+                <div class="chart"></div>
+                <div class="panel-footer"></div>
+            </div>
+            <div class="panel line1">
+                <h2>
+                    <a href="https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?type=web&code=SH600055#" style="text-decoration:none " title="查看更多">
+                    财务多方面能力分析</a>
+                </h2>
+                <select name="status" id="tabs" class="selector">
+                    <option>盈利能力分析</option>
+                    <option>成长能力分析</option>
+                    <option>运营能力分析</option>
+                    <option>补偿能力分析</option>
+                    <option>现金能力分析</option>
+                    <option>综合分析</option>
+                </select>
+                <div class="panel-footer"></div>
+                    <div id="content">
+                        <div id="chanpin0" class="none active">
+                            <div id="main1" class="chart"></div>
+                        </div>
+                    
+                        <div id="chanpin1" class="none">
+                            <div id="main2" class="chart"></div>
+                        </div>
+                    
+                        <div id="chanpin2" class="none">
+                            <div id="main3" class="chart"></div>
+                        </div>
+                        <div id="chanpin3" class="none">
+                            <div id="main4" class="chart"></div>
+                        </div>
+                        <div id="chanpin4" class="none">
+                            <div id="main5" class="chart"></div>
+                        </div>
+                        <div id="chanpin5" class="none">
+                            <div id="main6" class="chart"></div>
+                        </div>
+                    </div>
+            </div>
+            <div class="panel bar3">
+                <h2>
+                    <a href="https://emweb.securities.eastmoney.com/PC_HSF10/CapitalOperation/Index?type=web&code=SH600055#" style="text-decoration:none " title="查看更多">
+                    资本运行</a>
+                </h2>
+                <div class="chart"></div>
+                <div class="panel-footer"></div>
+            </div>
+        </div>
+    </section>
+    <script src="../js/flexible.js"></script>
+    <script src="../js/jquery.js"></script>
+    <script src="../js/echarts.min.js"></script>
+    <script src="../js/index.js"></script>
+    <script src="../js/Kmean.js"></script>
+        <script>
+            $(function () {
+                var li = $('#tabs');
+                var cc = $('#tabs option');
+                var len = cc.length;
+                li.change(function () {
+                    var t = parseInt(li.get(0).selectedIndex);
+                    for (var i = 0; i < len; i++) {
+                        if (t == i) {
+                            $('#chanpin' + t).show();
+                        } else {
+                            $('#chanpin' + i).hide();
+                        }
+                    }
+                });
+            });
+        </script>
+</body>
+</html>

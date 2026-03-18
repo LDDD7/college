@@ -1,0 +1,80 @@
+option = {
+  title: {
+    text: '资本运作_募集资金来源',
+    subtext: '（万东医疗：600055） -- 由已投入募集资金排序',
+    x:'center',
+    y:'0%'
+  },
+  tooltip: {
+    trigger: 'axis',
+    axisPointer: {
+      type: 'cross',
+      label: {
+        backgroundColor: '#6a7985'
+      }
+    },
+  },
+  toolbox: {
+    show : true,
+    feature : {
+      mark : {show: true},
+      dataView : {show: true, readOnly: false},
+      restore : {show: true},
+      saveAsImage : {show: true}
+    }
+  },
+  color:['#acd6ff', '#ffdc35', '#f75000', '#642100'],
+  legend: {
+    x: 'right',
+    y: '29',
+    orient: 'vertical',
+    //data: ["2022/3/30 增发新股", "已投入募集资金(万元)"]
+  },
+  dataset: {
+    //维度顺序
+
+    source :[
+      {
+          "公告日期": "2022/3/30 增发新股",
+          "实际募集资金净额(万元)": 204628.62,
+          "证券类别": "A股"
+      },
+      {
+          "公告日期": "2016/1/22 增发新股",
+          "实际募集资金净额(万元)": 86736.25,
+          "证券类别": "A股"
+      },
+      {
+          "公告日期": "1999/10/20 配股",
+          "实际募集资金净额(万元)": 9630,
+          "证券类别": "A股"
+      },
+      {
+          "公告日期": "1997/4/18 首发新股",
+          "实际募集资金净额(万元)": 12330,
+          "证券类别": "A股"
+      }
+    ]
+  },
+  xAxis: {
+    type: 'category',
+    splitLine: { 		// x轴分割线的配置
+      show: true,
+      lineStyle: {
+        color: ['#f0f0f0']
+      }
+    }
+  },
+  yAxis:[
+    {
+    type: 'value',
+    name : '单位：万元',
+    },
+  ],
+  series: [
+    {type: 'bar',
+    barWidth:'50%',
+    symbol: "none",
+    },
+  ],
+};

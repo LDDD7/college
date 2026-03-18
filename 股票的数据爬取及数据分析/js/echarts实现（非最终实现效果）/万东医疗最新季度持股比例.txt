@@ -1,0 +1,80 @@
+// 万东医疗最新季度持股比例
+(function() {
+  // 基于准备好的dom，初始化echarts实例
+  var myChart = echarts.init(document.querySelector(".line1 .chart"));
+
+  var option = {
+    legend: {
+      top: "48%",
+      itemWidth: 20,
+      itemHeight: 10,
+      textStyle: {
+        color: "rgba(255,255,255,.5)",
+        fontSize: "12"
+      }
+    },
+    tooltip: {
+      trigger: "item",
+      formatter: "{b} : {c} ({d}%)"
+    },
+    // 注意颜色写的位置
+    color: [
+      "#F08080",
+      "#5F9EA0",
+      "#DEB887",
+      "#D2691E",
+      "#FFE4C4",
+      "#8B4513",
+      '#DB7093',
+      "#FFC0CB",
+      "#800000",
+      "#F4A460"
+
+    ],
+    series: [
+      {
+        name: "",
+        type: "pie",
+        center: ['50%', '25%'],
+        // 如果radius是百分比则必须加引号
+        radius: '50%',
+        data: [
+          { value:7897883, name: "上海云锋新创股权投资中心(有限合伙)"},
+          { value:7359015, name: "中国银行股份有限公司-华宝中证医疗交易型开放式指数证券投资基金"},
+          { value:4551200, name: "侯志平"},
+          { value:4938333
+            , name: "北京万东医疗科技股份有限公司-2022年员工持股计划"},
+          { value:4365000
+            , name: "吴庆"},
+          { value:6520029
+            , name: "林金坤"},
+          { value:4093372
+            , name: "栗建伟"},
+          { value:18031825
+            , name: "江苏鱼跃科技发展有限公司"},
+          { value:157335122
+            , name: "美的集团股份有限公司"},
+          { value:4000059
+            , name: "赵家礼"}
+        ].sort(function(a,b){return a.value-b.value;}).reverse(),
+        // 修饰饼形图文字相关的样式 label对象
+        label: {
+          fontSize: 10
+        },
+        // 修饰引导线样式
+        labelLine: {
+          // 连接到图形的线长度
+          length: 10,
+          // 连接到文字的线长度
+          length2: 10
+        }
+      }
+    ]
+  };
+
+  // 使用刚指定的配置项和数据显示图表。
+  myChart.setOption(option);
+  window.addEventListener("resize", function() {
+    myChart.resize();
+  });
+})();

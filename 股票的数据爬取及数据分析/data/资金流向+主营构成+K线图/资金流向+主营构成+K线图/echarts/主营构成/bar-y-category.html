@@ -1,0 +1,358 @@
+<!--
+	此示例下载自 https://echarts.apache.org/examples/zh/editor.html?c=bar-y-category&code=PYBwLglsB2AEC8sDeAoWsD0GBcsDkAxAGYDsppeANFoDMBg9maA5GYE5BaskYANgKbYDar6VOmFsuADzC48gRfjAKXKAXPUDccoFIQwCHmgBCMqA4QGcArgCMw4yfgAUgSGNA5XKBBlUBgSoG8fAJRaR6MdjwBjLtGMAnVzcAT08AVgBSPG0AX0ptITd9IxMpACYABgBGAA4AWiy0vIBmLKCRbiJTPEyo-Lc2UCkAFmK67XRjCQBBDggAc2gpHz8uQNj64USRZK7qzKyATgKi0vLhSurmnPaGsCb8Vt23Od6BofwRgOiROISO2FnU_EzMlZKyyYquKqkSADZjiJ9iAWm11p0TGdBsNfNcJvcGk8JOkMmksu81l8Nj9qsUMkDhCC_jsIaIen0YZc4WMbsI7iJprpDHNUWkioUPmTNlJ_pEycT8CRSdjIRTzrDRuNbpMALqTfbADiQECwXBMnQAC2AAHdcGB_HouNiiMB_ABbACGYACuAAREhLTFYAAeAz-DAAPiQBmd6q8zrMgH65Jx21gM2Csbj9XwAE1wvCZYjV-H8A01YHWwRTeH52Nj1stfDwgDdFQBrcmZAKYRgFFFFyUUtlwBspoBTRTw8vDkyTObT_QzWZzWQJ6wLYCLvDwgG5lQDproALNUADRaANiVAAQJVHwgGalQCFSoAp5UAsOYbtuTGLtzrAJUGYAeZDaLW6lMGo0mrjWvT-LgppnoK3-ADW75verYQ0uAjEQR0tAA1CAuB1P9tQA-9jVgV9LVjAB5aAOFCWAiEtDgdGA0UkK4HR9lfWDdX1ICQN0S0ADcuG6HQAEkrRjcj4Ko2IO1YLxcK8PQOEtAxuGwHC8ONVh8LTYiU34RkHmgS1zR4GpsnyTksQeMBghAFSQCgskrjGBNVLqfB8SiY83H8FCID0HRZL5SgcjCeVIwaMC-AeQRaNwo1sAyAA6MJijSYpKFgRTlM8csq1rPBqMZXyOH8oLilKNIIqilTyxbBLCJ8vyeByQL_hyTLIqUlTp3nZd8u85BktSrKqs8Tdd33RLYCskQuHNEBNUtHQIB0dUGogYxzQAZW0kSrwaEQsFgQAWNMAR31AEIrQApn0Ab59AAdTBr0C1FDdQAIRS_xcEHArhCWwA9HUAcgNAD7owA7f0ANCNABX4wA9tUAI31ADanQA4OTWwAQt0AFhtAGc9QBd2MAbs9KFewAHzwADUAF3jAHkFQBvz0AecSDseQbY11VCiCIfCwAR3AMmuw7cd1ABhJUzSkfx-gMS0zHJ2A2Y54KXAamIHi6wSDC4Dh1UwDBAA28wAS6MAIeV9oWyKzStYWPxmODsAQimQGAYbIBgTwIGgaBaR5vnCImvqZuCOakCwbbAHQlQByv0AKjl7sANGUGugBXcLGuX0C8OmLuwvRoC8HXoDMEBLRs80dCceaffQXz_FgP2ODNAAZEawAQWA5PjvOREIdLFmpgART5CAAMQAURyZp_mKKhCEWE7qe6evG4ICvuhLnJ_gyMl859pvS7SKuS47iucm6E7Fn-DucgyE6K-KMIJ-KamSDSamO-pwpQpOulB592UAG5sfQV8wBfOAU_TzPeAjqOdECsCmOgWNxFlbGuoqIShYzw22BrYYEAD6ZgA_tUALBygA-M0AFyegB-v0AIbm58cTQH6GATU2BMrIMphRMS-Fv4U1gALIWQCsDgOgTAwA4aaAHVtbBOMKLqzoZrbWUA4BSH1obQI1BQFgLAYAKDlYGAD83OwgAV6zoaaC01oAgpiIEHEOrDYDh0jkpGOyAj7xzoRfLgV9_BwCUU_QKul_BXFgHkdmThAr7ArhAMQXBYys1jgAanwFEZBP8TgmAtiJZW8dTR-CmhAAAXjwQcbiCE83UYPPmCJ5INGyp4BYywNKfC0jpPSBlCJGQDuObYZk8AWQPA8GysY7IOQTE5FybkHieVzg0JATUeBBTCFkMIzQWrRQbHFFw7j6lFQCoFLI9d2k5SbK2HpDTsCLAGc0MIwzPA1UXCucZfS2bxLwO1Pc9UGg9WEH1AaQ0RrewWmbaas0eBxzlktNaW09rYyOnjHUZ0XyXXJtjO6T03pfT-oDVaoNIYw3hsjdGWN473PxoTYmpN2aELBTqWmqcA54EZszVmEUOZoq5ofNwvMGhdROV485wC7ZO1dtjD2kjhYXLzrfAOsjg6h30So2OPi86J2Tv7DOJFs61MiQtQuxRi5lwnjXOuDd6wEGbq3du4qu49z7gPXlwhh4l1HuPGVU8Z5z3FQvJeK814by3jvPeaQD6aOPmfRVl9r7soRZysAD9lHRxfoWN-H8xBfyPu4hoxCOAAJ4MA8hsDEFmvQNwVB6DMGELlv-USuF8GeqjRsP-SsyGQNgTQkN9C9SMMVcwiaCj2EG1pNw8B_ChGiMzRIq0NoxgyLkaHRRj8mVqMVW4TNWidF6KbU6oxJizEZAsVYmxdiHGwGcXgVxiqvU-zmASoB7bhB-LAAE4J2BQlTroTin2zpW0LWiTKdyUwFKtVUm8ZJAo0meH0lwQyNJsl4ABHkgpOyL62Xso5WZlSIrVMLF5OWvSUqNOCmkIZlUOmxRrN066AHmpgZGXlZZgG11BTSIsOZk5ZyLK2QtGDQGwhohIOhjZnVCJVIaHswaw1RpUpEPis5RzLkYBWhtHassfawqeQHK6bymMPReh9H6ANgbg2hrDRGqNMZ3KpjqAmRNtFQteaC6T8L6apiZizdF0L2aYuNri02k053IBtg7Z2bt47ksVgx6l_tcB0vkTARl0dmWZrZTSu13KF0NH5YK8uncRXSqbi3NuYrK7d17v3RN6jlWqonhq2e89F7L1XjK9em9t7it3mFE1WLd2n0zVa3RNq74kQdQY1-79P6bsi0Q5NfrSE8IocGxVYa0EYKwYqmNeCuBVboT6-rgaqG0I66rHNvK80NsLZwqgqay0wOEWIxVVapG1ts_WhRjnVFIF3SIBdBWu2Oufr2uEpjzGWOANY2x9iB1jpcTlwe065azvoyyo-S6V0hIyJmrd-dvsLR3dtnbuKYlHriSe14GJz2EW0rpK9GSHhZJMgUiKeA-SWUIsU0pH7nKuW_R5X9PKkorOCs0Fp6GIPxUQ7BtZuUxnQYmYOQKxQcjoYWXVSnQH645HCnBtq25NldTI24CjBzqMsro5bQlPHmM3LY9G6TnGXmEPefxr5QnfkiYBeJ4FUnjoyYhfJsmMLlM2bUyizTnMwjczlr99AeKDP0aMxgYlpmyWe0pS9twNLVv0tYRt5zirXMcszh5gHBcCBF1Lr56utcAsSqC7H2V4WFWtui2PWL094vasS3qlLBr0uEEy_vO7irT6HsiXtor_g7WlZUc60crrKsJt67V_W_rU2NaQc13wrXI2Zs63G7rTej59YDWmwbfeRtAWqyIcbBb8AcOLTNgRc2K2Lc9jWpO3v7P7afsy0PZfeUV424YsYfbTtDsu6O8dk7eUPYWk9iX86AdvaCR9r7m7v77-EPu-k2JlZrNeA5FWBST2EvTwGvVvSlBMlR1XBR35BfSQjfTKRzgqRxwP3QBqQalw36VaTCjJwrEg2wzqQmVWRPRpyILcGwKmV7lmR5ww1qiWTpyJwXjriIz5xIweEF16n6ko0ORo2EHFytil2uVYx1weQV1gG43jmV0-UEx-T-VE0BQkxBXY2k1k0hUNzEJphNyRXU1RS0wtytz-xNgeEEMJWMxJTMx9gsy9n4Lli90Dh9wc27U2xc0jkr3c0QAJ22280j2FRjxCzjylUCMT3lWn3zlTzVUrjiy1UIB1SS31TSyNSy1NX3zy0tW0WtTc3vhcLr0tAb3dR62Hxb0AVHw70zRawjXa15X73EiKMHhH3b3TSGxqMnwfEzVnxgBzAXy4SX3LQW15SWw3zrScJ32bS21D120yMK2PyOz8BOwHTOwuxHWu2v2Lzzjvz2E8We082whgGXVf2Q3f09U_y_3QNgF-ziG_0B2uNuK_hiBPiAA
+	⚠ 请注意，该图表不是 Apache ECharts 官方示例，而是由用户代码生成的。请注意鉴别其内容。
+-->
+<!DOCTYPE html>
+<html lang="zh-CN" style="height: 100%">
+<head>
+  <meta charset="utf-8">
+</head>
+<body style="height: 100%; margin: 0">
+  <div id="container" style="height: 100%"></div>
+
+  
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts@5.4.2/dist/echarts.min.js"></script>
+  <!-- Uncomment this line if you want to dataTool extension
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts@5.4.2/dist/extension/dataTool.min.js"></script>
+  -->
+  <!-- Uncomment this line if you want to use gl extension
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts-gl@2/dist/echarts-gl.min.js"></script>
+  -->
+  <!-- Uncomment this line if you want to echarts-stat extension
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts-stat@latest/dist/ecStat.min.js"></script>
+  -->
+  <!-- Uncomment this line if you want to use map
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts@4.9.0/map/js/china.js"></script>
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts@4.9.0/map/js/world.js"></script>
+  -->
+  <!-- Uncomment these two lines if you want to use bmap extension
+  <script type="text/javascript" src="https://api.map.baidu.com/api?v=3.0&ak=YOUR_API_KEY"></script>
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts@5.4.2/dist/extension/bmap.min.js"></script>
+  -->
+
+  <script type="text/javascript">
+    var dom = document.getElementById('container');
+    var myChart = echarts.init(dom, null, {
+      renderer: 'canvas',
+      useDirtyRect: false
+    });
+    var app = {};
+    
+    var option;
+
+    option = {
+  //: '#f7f7f7',//背景颜色
+  title:[
+    {
+      text: '近五年主营构成',
+      subtext: '(按产品分类)',
+      x:'center',
+      y:'5%'
+    },
+    {
+      subtext: '2018-12-31',
+      left: '20%',
+      top: '43%',
+      textAlign: 'center'
+    },
+    {
+      subtext: '2019-12-31',
+      left: '48%',
+      top: '43%',
+      textAlign: 'center'
+    },
+    {
+      subtext: '2020-12-31',
+      left: '76%',
+      top: '43%',
+      textAlign: 'center'
+    },
+    {
+      subtext: '2021-12-31',
+      left: '30%',
+      top: '78%',
+      textAlign: 'center'
+    },
+    {
+      subtext: '2022-12-31',
+      left: '65%',
+      top: '78%',
+      textAlign: 'center'
+    },
+  ],
+  tooltip : {
+    show: true,
+    formatter: "{a} <br/>{b} : {c} (亿)"
+  },
+  
+  legend: [{
+    x : 'right',
+    y : '5%',
+    data:['其他(补充)','其他收入'],
+  },
+  {
+    x : 'right',
+    y : '10%',
+    data:['医疗器械制造', '劳务及服务'],
+  }],
+  toolbox: {
+    show : true,
+    feature : {
+      mark : {show: true},
+      dataView : {show: true, readOnly: false},
+      restore : {show: true},
+      saveAsImage : {show: true}
+    }
+  },
+  calculable:false,
+  series : [
+    {
+      name:'2018-12-31',
+      type:'pie',
+      center: ['20%', '30%'],
+      radius : [65,85], 
+      data:[
+        {value:0.5323, name:'其他(补充)'},
+        {value:0.3312, name:'其他收入'},
+        {value:8.682, name:'医疗器械制造'},
+        {value:0, name:'劳务及服务'},
+      ],
+      emphasis: {
+        itemStyle: {
+          // 阴影模糊系数
+          shadowBlur: 10,
+          // 属性设置或返回形状与阴影的水平距离,或称X轴偏移量
+          shadowOffsetX: 0,
+          shadowColor: 'rgba(0, 0, 0, 0.5)'
+        }
+      },
+      label: { //默认参数
+        normal:{
+         show:true,
+         position:'inner'
+        }
+      },
+      itemStyle: {//系列级个性化
+        normal: {
+          color: function(params) {
+            var colorList = [
+                          '#339CD1','#FE8463','#9BCA63','#FAD860',
+                           '#9CD2ED','#F8AB96','#80BF35','#F3C72C','#C1232B'
+                        ];
+            return colorList[params.dataIndex]
+          },
+          labelLine:{//饼图不显示线条
+              length:2,
+              show:false
+          },
+          label:{//饼图不显示文字
+              show:true,
+              position : 'inner',//饼图图上显示百分比
+              formatter : function (params) {                        
+                return (params.percent - 0).toFixed(0) + '%'
+            },
+            textStyle:{
+                fontSize:10
+            }
+          },
+        }                            
+      }
+    },
+    {
+      name:'2019-12-31',
+      type:'pie',
+      center: ['48%', '30%'],
+      radius : [65,85], 
+      data:[
+        {value:0.5154, name:'其他(补充)'},
+        {value:0.163, name:'其他收入'},
+        {value:9.145, name:'医疗器械制造'},
+        {value:0, name:'劳务及服务'},
+      ],
+      emphasis: {
+        itemStyle: {
+          // 阴影模糊系数
+          shadowBlur: 10,
+          // 属性设置或返回形状与阴影的水平距离,或称X轴偏移量
+          shadowOffsetX: 0,
+          shadowColor: 'rgba(0, 0, 0, 0.5)'
+        }
+      },
+      itemStyle: {//系列级个性化
+          normal: {
+              color: function(params) {
+                  var colorList = [
+                          '#339CD1','#FE8463','#9BCA63','#FAD860',
+                           '#9CD2ED','#F8AB96','#80BF35','#F3C72C','#C1232B'
+                        ];
+                  return colorList[params.dataIndex]
+              },
+              labelLine:{//饼图不显示线条
+                  length:2,
+                  show:false
+              },
+              label:{//饼图不显示文字
+                  show:true,
+                  position : 'inner',//饼图图上显示百分比
+                  formatter : function (params) {                        
+                    return (params.percent - 0).toFixed(0) + '%'
+                  },
+                  textStyle:{
+                      fontSize:10
+                  }
+              }
+          }                           
+      }
+    }, 
+    {
+      name:'2020-12-31',
+      type:'pie',
+      center: ['76%', '30%'],
+      radius : [65,85], 
+      data:[
+        {value:0.5263, name:'其他(补充)'},
+        {value:0, name:'其他收入'},
+        {value:10.29, name:'医疗器械制造'},
+        {value:0.5027, name:'劳务及服务'},
+      ], 
+      emphasis: {
+        itemStyle: {
+          // 阴影模糊系数
+          shadowBlur: 10,
+          // 属性设置或返回形状与阴影的水平距离,或称X轴偏移量
+          shadowOffsetX: 0,
+          shadowColor: 'rgba(0, 0, 0, 0.5)'
+        }
+      },
+      itemStyle: {//系列级个性化
+          normal: {
+              color: function(params) {
+                  var colorList = [
+                          '#339CD1','#FE8463','#9BCA63','#FAD860',
+                           '#9CD2ED','#F8AB96','#80BF35','#F3C72C','#C1232B'
+                        ];
+                  return colorList[params.dataIndex]
+              },
+              labelLine:{//饼图不显示线条
+                  length:2,
+                  show:false
+              },
+              label:{//饼图不显示文字
+                  show:true,
+                  position : 'inner',//饼图图上显示百分比
+                  formatter : function (params) {                        
+                    return (params.percent - 0).toFixed(0) + '%'
+                  },
+                  textStyle:{
+                      fontSize:10
+                  }
+              }
+          }                           
+      }
+    },
+    {
+      name:'2021-12-31',
+      type:'pie',
+      center: ['30%', '65%'],
+      radius : [65,85], 
+      data:[
+        {value:0.5415, name:'其他(补充)'},
+        {value:0, name:'其他收入'},
+        {value:10.38, name:'医疗器械制造'},
+        {value:0.6383, name:'劳务及服务'},
+      ], 
+      emphasis: {
+        itemStyle: {
+          // 阴影模糊系数
+          shadowBlur: 10,
+          // 属性设置或返回形状与阴影的水平距离,或称X轴偏移量
+          shadowOffsetX: 0,
+          shadowColor: 'rgba(0, 0, 0, 0.5)'
+        }
+      },
+      itemStyle: {//系列级个性化
+          normal: {
+              color: function(params) {
+                  var colorList = [
+                          '#339CD1','#FE8463','#9BCA63','#FAD860',
+                           '#9CD2ED','#F8AB96','#80BF35','#F3C72C','#C1232B'
+                        ]; 
+                  return colorList[params.dataIndex]
+              },
+              labelLine:{//饼图不显示线条
+                  length:2,
+                  show:false
+              },
+              label:{//饼图不显示文字
+                  show:true,
+                  position : 'inner',//饼图图上显示百分比
+                  formatter : function (params) {                        
+                    return (params.percent - 0).toFixed(0) + '%'
+                  },
+                  textStyle:{
+                      fontSize:10
+                  }
+              }
+          }                           
+      }
+    },
+    {
+      name:'2022-12-31',
+      type:'pie',
+      center: ['65%', '65%'],
+      radius : [65,85], 
+      data:[
+        {value:0.5423, name:'其他(补充)'},
+        {value:0, name:'其他收入'},
+        {value:9.865, name:'医疗器械制造'},
+        {value:0.8046, name:'劳务及服务'},
+      ], 
+      emphasis: {
+        itemStyle: {
+          // 阴影模糊系数
+          shadowBlur: 10,
+          // 属性设置或返回形状与阴影的水平距离,或称X轴偏移量
+          shadowOffsetX: 0,
+          shadowColor: 'rgba(0, 0, 0, 0.5)'
+        }
+      },
+      itemStyle: {//系列级个性化
+          normal: {
+              color: function(params) {
+                  var colorList = [
+                          '#339CD1','#FE8463','#9BCA63','#FAD860',
+                           '#9CD2ED','#F8AB96','#80BF35','#F3C72C','#C1232B'
+                        ];
+                  return colorList[params.dataIndex]
+              },
+              labelLine:{//饼图不显示线条
+                  length:2,
+                  show:false
+              },
+              label:{//饼图不显示文字
+                  show:true,
+                  position : 'inner',//饼图图上显示百分比
+                  formatter : function (params) {                        
+                    return (params.percent - 0).toFixed(0) + '%'
+                  },
+                  textStyle:{
+                      fontSize:10
+                  }
+              }
+          }                           
+      }
+    },   
+    
+    
+    
+  ]
+};
+
+    if (option && typeof option === 'object') {
+      myChart.setOption(option);
+    }
+
+    window.addEventListener('resize', myChart.resize);
+  </script>
+</body>
+</html>

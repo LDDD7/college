@@ -1,0 +1,162 @@
+<!--
+	此示例下载自 https://echarts.apache.org/examples/zh/editor.html?c=bar-stack&code=PYBwLglsB2AEC8sDeAoWtJgDYFMBcya6GOAHmAQOSCL8YClygLnqDccoKQhgIeaAIRoBD_gMhGBYcoJD_lADRF0AZwCuAIzBkKsSoFVlQLLygLH_A_XKBhRWGjYpPJQDMAUh3FYATwMAGU0QC-I9GGDAskEAVTmwAJwgA5gE4vlQAhqQQYmbEEVEACsAQ0LKhhObOFiD4CmIAFmEAJsAA7pS6jroAZsC-ALZhYKkEVRLQAMaQMLAAFCBhvmF1YgCU6RkAbgOwvjhYAGphWAiw_YPDANrWALoAdNBDOADcuug1vr1TFxAr1kKwy4hrQ2K7uNABYHlHsDcAPA8fhAANTAsbeDLoWYLJawYGISh_KS-AD0AD5KHDVgMXhsIHsGr4ANYhLHPTb43ZiEIQHBiAByhyxmKoZJxFL2UywEhwzPU5Uh9lOMxwYAkvjg0MWWBO5iF6Eq6FwwWghQIGwh6EKjTC6sogG5lQDproALNUADRaANiVAAQJAFpAJRKgDLbYQKQBuioA1uU4gFMIwCiivw7Y6hNsnMQIO0YAQAES-YBtQoAJRwnXDQfQ-ko7RwKRCMXQVkotgFsEcmtg2rAutgGwNJotNvYgBpzJ2UN2en3W-uNgAqwDLWGtLEAbKaAU0UeuoRsJA7oQ2HYJHo6r44nk3oDOnM75s5YDABWOwKifOVxYKTAfTjcR5UoEPw8pdVHCNcU5YtanXzWklLywfKXjC-G8iooAHloCwKxYCqJZqULJd0AaAIQw7LIny_C8P1_f8wCQvUsGSHBGykAZKG2aDhVmMQXFmT9vzQ69eUVDIxDCCYcAAQTEABJODkOoq8_zoioHCDAJ_DVM8HhwKp5CMUwl38AI8ikgAWGTdGPJpgDqKgTA3UMUjCZIABkwikOZeJ5QSiFIFjIjEdVdGfDAsIUdpGhwAJagsDcXzLPUACZrAARgADmtALfOtQwAsbfyAoATlC8LIui6x_ISiKovuSh_N8gK0qSzLsvCsL0qIgT0H3SxrKiOzzAczDsioLkeQLBUiAq6l_DpGriAcg46hyKszStP0vMchqFAI9cYK_Mt2iJKgWMKUacDqEACjEaqxPMGp2gkWzchpOkWuIejzFLcsNkMXYADZYt8-5FN2Xyt0Me4t12QwAHYHt2ILrp-6wXu2Col16w4qGbb1fQdUb6oGybRvIsI5oWpbppWtawg2_aHLOYBdv2ygOtpaJhVO4hzvVaxdkU27_tganDC3ALvoZj7IvutnFK-16ucU57gblIMwf6qgjSG2sG2muGqAR6akZRhRoDkZbVvWzbcfA_G9qoYmjrJ6bKYrd7DByt7dkBrdzf5znrt2AL6bth3rsFk7QeFPqBsh1t22lpzKDl4UFfmpWVfRtWsY14U8YJ3XDtJwVDZ1KmLeu3y0_uamHcMILM_t2LmbzgLrH5vPrFi2LPs-12FXuYh7I98GFC7Hs-2YIcRzHP3xoDwjpsmgB1CBCi-Ahi6TnyK1i3Yt0Ul77mnoLfMMRT7gCgKPuzteN63a6Aqt2B16esLDAq8wMfVnHo612ODs6hOMnJ2CBiJAzcK8a-cOVgBlTDcA_yEPh_banyDgJa18n4U2ThWDUY0Bp1GSJiRwyA4FUAaKQJB2wa4nRBm1FA9gjhAA
+	⚠ 请注意，该图表不是 Apache ECharts 官方示例，而是由用户代码生成的。请注意鉴别其内容。
+-->
+<!DOCTYPE html>
+<html lang="zh-CN" style="height: 100%">
+<head>
+  <meta charset="utf-8">
+</head>
+<body style="height: 100%; margin: 0">
+  <div id="container" style="height: 100%"></div>
+
+  
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts@5.4.2/dist/echarts.min.js"></script>
+  <!-- Uncomment this line if you want to dataTool extension
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts@5.4.2/dist/extension/dataTool.min.js"></script>
+  -->
+  <!-- Uncomment this line if you want to use gl extension
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts-gl@2/dist/echarts-gl.min.js"></script>
+  -->
+  <!-- Uncomment this line if you want to echarts-stat extension
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts-stat@latest/dist/ecStat.min.js"></script>
+  -->
+  <!-- Uncomment this line if you want to use map
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts@4.9.0/map/js/china.js"></script>
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts@4.9.0/map/js/world.js"></script>
+  -->
+  <!-- Uncomment these two lines if you want to use bmap extension
+  <script type="text/javascript" src="https://api.map.baidu.com/api?v=3.0&ak=YOUR_API_KEY"></script>
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts@5.4.2/dist/extension/bmap.min.js"></script>
+  -->
+
+  <script type="text/javascript">
+    var dom = document.getElementById('container');
+    var myChart = echarts.init(dom, null, {
+      renderer: 'canvas',
+      useDirtyRect: false
+    });
+    var app = {};
+    
+    var option;
+
+    option = {
+  title: {
+    text: '近五年主营构成（行业）',
+    subtext: '单位：亿元',
+    x:'3%',
+    y:'0%'
+  },
+  tooltip: {
+    trigger: 'axis',
+    axisPointer: {
+      type: 'shadow'
+    },
+    formatter: function (params) {
+      var relVal = params[0].name;
+      for (var i = 0, l = params.length; i < l; i++) {
+        relVal += '<br/>' + params[i].marker + params[i].seriesName + ' : ' + params[i].value + '亿'
+      }
+      return relVal;
+    }
+  },
+  legend: [{
+    data: ['医疗器械制造-利润', '其他（补充）-利润',],
+    icon: "roundRect",
+    x:'center',
+    y:'0%'
+  },{
+    data: ['医疗器械制造-成本', '其他（补充）-成本', 'Total-主营收入(亿)',],
+    icon: "roundRect",
+    x:'center',
+    y:'5%'
+  }],
+  toolbox: {
+    show: true,
+    feature: {
+      dataView: { show: true, readOnly: false },
+      magicType: { show: true, type: ['line', 'bar'] },
+      restore: { show: true },
+      saveAsImage: { show: true }
+    }
+  },
+  grid: {
+    left: '3%',
+    right: '4%',
+    bottom: '3%',
+    containLabel: true
+  },
+  xAxis: [
+    {
+      type: 'category',
+      data: ['2018-12-31', '2019-12-31', '2020-12-31', '2021-12-31', '2022-12-31']
+    }
+  ],
+  yAxis: [
+    {
+      type: 'value'
+    }
+  ],
+  series: [
+    {
+      name: '医疗器械制造-利润',
+      type: 'bar',
+      stack: 'Ad',
+      emphasis: {
+        focus: 'series'
+      },
+      data: [3.692, 4.253, 5.37, 4.86, 4.053]
+    },
+    {
+      name: '其他（补充）-利润',
+      type: 'bar',
+      stack: 'Ad',
+      emphasis: {
+        focus: 'series'
+      },
+      data: [0.4696, 0.3517, 0.3312, 0.4373, 0.4425]
+    },
+  {
+      name: '医疗器械制造-成本',
+      type: 'bar',
+      stack: 'next',
+      emphasis: {
+        focus: 'series'
+      },
+      data: [5.321, 5.055, 5.422, 6.16, 6.166]
+    },
+    {
+      name: '其他（补充）-成本',
+      type: 'bar',
+      stack: 'next',
+      emphasis: {
+        focus: 'series'
+      },
+      data: [0.06262, 0.1638, 0.1951, 0.1042, 0.09977]
+    },    
+    {
+      name: 'Total-主营收入(亿)',
+      type: 'bar',
+      barWidth: 10,
+      data: [9.5453, 9.8234, 11.3163, 11.5615, 11.2123],
+      emphasis: {
+        focus: 'series'
+      },
+      markLine: {
+        lineStyle: {
+          type: 'dashed'
+        },
+        data: [[{ type: 'min' }, { type: 'max' }]]
+      }
+    },
+  ]
+};
+
+    if (option && typeof option === 'object') {
+      myChart.setOption(option);
+    }
+
+    window.addEventListener('resize', myChart.resize);
+  </script>
+</body>
+</html>

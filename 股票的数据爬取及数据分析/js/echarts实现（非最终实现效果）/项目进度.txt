@@ -1,0 +1,132 @@
+option = {
+  title: {
+    text: '资本运作_项目进度',
+    subtext: '（万东医疗：600055） -- 由已投入募集资金排序',
+    x:'center',
+    y:'0%'
+  },
+  tooltip: {
+    trigger: 'axis',
+    axisPointer: {
+      type: 'cross',
+      label: {
+        backgroundColor: '#6a7985'
+      }
+    },
+  },
+  toolbox: {
+    show : true,
+    feature : {
+      mark : {show: true},
+      dataView : {show: true, readOnly: false},
+      restore : {show: true},
+      saveAsImage : {show: true}
+    }
+  },
+  color:['#ff3399', '#acd6ff', '#ffdc35', '#f75000', '#642100'],
+  legend: {
+    x: '75%',
+    y: '2%',
+    orient: 'vertical',
+    data: ["计划投资(万元)", "已投入募集资金(万元)"]
+  },
+  dataset: {
+    //维度顺序
+
+    source :[
+      {
+          "项目名称": "医学影像云平台项目",
+          "计划投资(万元)": 10000,
+          "已投入募集资金(万元)": 0
+      },
+      {
+          "项目名称": "营销服务体系建设项目",
+          "计划投资(万元)": 5000,
+          "已投入募集资金(万元)": 1033.04
+      },
+      {
+          "项目名称": "DR及DRF产品研发及产业化项目",
+          "计划投资(万元)": 35648.58,
+          "已投入募集资金(万元)": 4007.66
+      },
+      {
+          "项目名称": "DSA产品研发及产业化项目",
+          "计划投资(万元)": 23339.31,
+          "已投入募集资金(万元)": 4547.05
+      },
+      {
+          "项目名称": "CT产品研发及产业化项目",
+          "计划投资(万元)": 26693.8,
+          "已投入募集资金(万元)": 6750.44
+      },
+      {
+          "项目名称": "MRI产品研发及产业化项目",
+          "计划投资(万元)": 44412.54,
+          "已投入募集资金(万元)": 6999.02
+      },
+      {
+          "项目名称": "投资上海陆自企业管理咨询中心(有限合伙)",
+          "计划投资(万元)": 28009.8,
+          "已投入募集资金(万元)": 14765.7
+      },
+      {
+          "项目名称": "偿还银行贷款项目",
+          "计划投资(万元)": 21950,
+          "已投入募集资金(万元)": 21950
+      },
+      {
+          "项目名称": "高性能DR、MRI、CT影像诊断设备产业化项目",
+          "计划投资(万元)": 30521,
+          "已投入募集资金(万元)": 29812.15
+      },
+      {
+          "项目名称": "补充流动资金",
+          "计划投资(万元)": 78228.17,
+          "已投入募集资金(万元)": 74597.36
+      }
+    ]
+  },
+  xAxis: {
+    type: 'value',
+    name : '单位：元',
+    splitLine: { 		// x轴分割线的配置
+      show: true,
+      lineStyle: {
+        color: ['#f0f0f0']
+      }
+    },
+    axisLabel:{
+        formatter:(value) => {
+            if(value >= 0){
+                value = (value) + '元';
+            }
+            return value;
+        }
+      }
+  },
+  yAxis:[
+    {
+    type: 'category',
+
+    axisLabel: {
+      color: "#000",
+      interval: 0,
+      formatter: function(value) {
+        if (value.length > 9) {
+          return value.substring(0, 9) + "...";
+        } else {
+          return value;
+        }
+      }
+    },
+    },
+  ],
+  series: [
+    {type: 'bar',
+    symbol: "none",
+    },
+    {type: 'bar',
+    symbol: "none",
+    },
+  ],
+};
